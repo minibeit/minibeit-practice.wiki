@@ -18,8 +18,9 @@
 - PR명은 [branch 이름]/issue , ex) issue가 '#1 이슈 이름' 이면 브랜치 명은 "feature/1", PR 명은 [feature/1] 이슈 이름
 - master or develop 브랜치로 바로 푸시하지 않고 무조건 issue 와 PR 생성 후 merge를 사용한다.
 
-## PR 예시 로그인 기능 개발이 필요한 경우
+## Commit & PR 예시 로그인 기능 개발이 필요한 경우
 1. issue 생성 , issue 이름 : 로그인 기능 구현
 2. feature/issue번호 브랜치 생성
-3. 해당 브랜치에서 작업 후 PR 요청 PR 명 [feature/1] 로그인 기능 구현
-4. PR Approve 되면 develop 브랜치로 merge
+3. 해당 브랜치에서 작업 commit ex) feat: 로그인 기능 구현(#1(이슈번호)) 
+4. PR 요청 PR 명 [feature/1] 로그인 기능 구현
+5. PR Approve 되면 develop 브랜치로 merge
